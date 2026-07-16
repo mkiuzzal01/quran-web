@@ -43,7 +43,35 @@ export default function Sheet({
         className={`
           fixed top-0 z-50 h-full ${width}
           bg-base
+          shadow-2xl flex flex-col
 
+          will-change-transform
+          transition-transform duration-1000 ease-in-out
+
+          ${isLeft ? "left-0" : "right-0"}
+
+          ${open
+            ? "translate-x-0"
+            : isLeft
+              ? "-translate-x-full"
+              : "translate-x-full"
+          }
+        `}
+      >
+        <div className="h-16 flex items-center justify-between px-4 border-b border-[#4db891] ">
+          <h2 className="text-gold font-arabic text-lg">
+            {title}
+          </h2>
+
+          <button
+            onClick={() => dispatch(closeSettings())}
+            className="icon-btn"
+          >
+            ✕
+          </button>
+        </div>
+
+        {children}
       </aside>
     </>
   );
