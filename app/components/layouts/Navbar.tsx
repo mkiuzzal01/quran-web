@@ -35,9 +35,37 @@ export default function Navbar() {
             <Menu className="w-5 h-5" />
           </button>
 
+          {/* BRAND */}
+          <div className="flex-1 flex justify-center">
+            <Link href="/" className="flex items-center gap-3 no-underline">
+
+              <div className="w-10 h-10 flex items-center justify-center  border-[rgba(201,168,76,0.22)] bg-elevated shrink-0">
+                <Image src={logo} alt="Logo" width={90} height={90} className="rounded-lg" />
+              </div>
+
+              <div className="flex flex-col gap-[3px]">
+                <span className="text-gold text-md lg:text-xl 2xl:text-2xl tracking-[3px] font-medium leading-none">
+                  The Holy Qur'an
+                </span>
+                <span className="text-muted text-sm italic leading-none">
+                  Guidance for mankind
+                </span>
+              </div>
+
+            </Link>
+          </div>
+
+
+
+          {/* ACTIONS */}
+          <div className="flex items-center gap-[6px]">
+            <ShareButton />
+          </div>
 
         </Container>
       </header>
+
+      {settingsOpen && <Sidebar />}
     </>
   );
 }
