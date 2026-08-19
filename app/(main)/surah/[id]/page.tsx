@@ -41,6 +41,30 @@ export default async function SurahPage({ params }: SurahPageProps) {
           </div>
         </div>
 
+        {/* AYAH LIST */}
+        <div className="space-y-4 md:space-y-6">
+          {ayahs.map((ayah: TAyah, index: number) => (
+            <div
+              key={ayah.number}
+            >
+              <AyahCard
+                ayah={ayah}
+
+              />
+
+              {index !== ayahs.length - 1 && (
+                <div className="mt-6 flex justify-center">
+                  <div className="w-10 h-px bg-theme opacity-10" />
+                </div>
+              )}
+            </div>
+          ))}
+
+
+          <p className="text-xs tracking-widest text-muted uppercase">
+            Surah Number : {surah} | Type : {type}
+          </p>
+        </div>
 
       </Container>
     </div>
