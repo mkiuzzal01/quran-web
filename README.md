@@ -19,3 +19,14 @@ A modern, fast, and responsive Qur'an web application built with **Next.js (App 
 
 ## Tech Stack
 
+- **Next.js (App Router)**
+- **TypeScript**
+- **Tailwind CSS**
+- **Redux Toolkit**
+- **LocalStorage (custom persistence)**
+- **Server Actions (SSR fetching pattern)**
+
+---
+
+## Getting Started
+
