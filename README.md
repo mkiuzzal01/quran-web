@@ -30,3 +30,11 @@ A modern, fast, and responsive Qur'an web application built with **Next.js (App 
 
 ## Getting Started
 
+### 1. Install dependencies
+
+```bash
+npm install
+# or
+yarn install
+# or
+pnpm install
